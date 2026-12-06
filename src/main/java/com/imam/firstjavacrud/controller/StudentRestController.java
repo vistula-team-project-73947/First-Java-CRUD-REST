@@ -14,6 +14,8 @@ import java.net.URI;
 @RequestMapping("/api")
 public class StudentRestController {
 
+    private static final String CONTRIBUTOR_STUDENT_ID = "68899";
+
     private final StudentRepository repository;
 
     public StudentRestController(StudentRepository repository) {
@@ -33,6 +35,14 @@ public class StudentRestController {
                         s.getName().toLowerCase(Locale.ROOT)
                         .contains(name.toLowerCase(Locale.ROOT)))
                 .toList();
+    }
+
+    @GetMapping("/students/statistics")
+    public Map<String, Object> getStatistics() {
+        return Map.of(
+                "totalStudents", repository.count(),
+                "contributorStudentId", CONTRIBUTOR_STUDENT_ID
+        );
     }
 
     @GetMapping("/students/{id}")
