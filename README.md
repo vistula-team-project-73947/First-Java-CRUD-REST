@@ -131,3 +131,25 @@ Contribution of Muhammadjon Negmatov (68899):
   and the empty-database case.
 - Documented the endpoint in this README.
 - Work delivered on branch `feature/student-statistics-68899`.
+
+### Pull Requests
+
+- Partner contribution (merged):
+  https://github.com/vistula-team-project-73947/First-Java-CRUD-REST/pull/1
+
+- Reciprocal contribution: Pending because the partner
+  has not made a Java REST extension repository available.
+
+## Automated Test Results
+
+Run the tests using:
+
+    .\mvnw.cmd test
+
+Results:
+- Tests run: 5
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+- Build: SUCCESS
+
